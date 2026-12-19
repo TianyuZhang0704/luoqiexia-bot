@@ -22,6 +22,12 @@ export ANTHROPIC_API_KEY=你的key     # 或者先运行 ant auth login
 .venv/bin/python chat.py
 ```
 
+没有 API key 的话，可以用 `chat_free.py`：它通过本机已登录的 [Claude Code](https://claude.com/claude-code) 生成回复，用的是你 Claude 账号的额度，不需要安装任何 Python 依赖。
+
+```bash
+python3 chat_free.py
+```
+
 聊天中输入 `/reset` 清空对话，`/quit` 退出。
 
 想改他的性格和说话方式，编辑 `persona.md` 即可，不用动代码。
